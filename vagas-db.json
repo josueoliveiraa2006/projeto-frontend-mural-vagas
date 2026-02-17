@@ -1,0 +1,32 @@
+{
+  "vagas": [
+    {
+      "id": "1",
+      "nome": "analista de sistemas",
+      "descricao": "trabalhar com análise de sistemas bancários",
+      "foto": "foto1.jpeg",
+      "salario": 1900
+    },
+    {
+      "id": "2",
+      "nome": "analista de redes",
+      "descricao": "trabalhar com manutenção de redes",
+      "foto": "foto2.jpg",
+      "salario": 1900
+    },
+    {
+      "id": "3",
+      "nome": "Analista de redes",
+      "descricao": "configurar redes para usuários internos e externos pot meio de suporte remoto.",
+      "foto": "foto3.jpeg",
+      "salario": "2674"
+    },
+    {
+      "id": 4,
+      "nome": "Assistente administrativo",
+      "descricao": "Auxiliar o coordenador de TI",
+      "foto": "foto4.jpeg",
+      "salario": 1900
+    }
+  ]
+}

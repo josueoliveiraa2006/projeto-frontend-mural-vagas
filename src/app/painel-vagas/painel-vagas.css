@@ -1,0 +1,9 @@
+#formulario{
+    justify-content: center;
+}
+
+#cabecalho{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}

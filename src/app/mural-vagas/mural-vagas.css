@@ -1,0 +1,18 @@
+.lista-vagas {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center; /* eixo horizontal */
+    align-items: center;     /* eixo vertical */
+
+    min-height: 100vh;       /* ocupa a altura da tela */
+}
+
+
+.lista-vagas .card{
+    margin: 5px 10px;
+    min-height: 500px
+
+}  
+
+
